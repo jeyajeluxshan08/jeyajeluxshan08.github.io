@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 620" role="img" aria-labelledby="qt qd">
+<title id="qt">Quadrupedal robot technical concept</title><desc id="qd">Illustrative vector diagram of a four-legged articulated robot; it is not a photograph or a dimensionally accurate engineering drawing.</desc>
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#71bfc4" stroke-opacity=".12" stroke-width="1"/></pattern><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b5365"/><stop offset="1" stop-color="#0a2839"/></linearGradient><linearGradient id="metal" x1="0" x2="1"><stop stop-color="#d6f9f4"/><stop offset="1" stop-color="#61c9d1"/></linearGradient></defs>
+<rect width="940" height="620" fill="#091b2b"/><rect width="940" height="620" fill="url(#grid)"/>
+<g fill="none" stroke="#61b8c8" stroke-opacity=".3"><path d="M82 506H848 M88 108H846" stroke-dasharray="6 12"/><ellipse cx="478" cy="475" rx="317" ry="65" stroke-dasharray="10 8"/><path d="M470 80V559" stroke-dasharray="5 10"/></g>
+<g transform="translate(0,-22)" stroke-linecap="round" stroke-linejoin="round">
+<!-- far legs -->
+<g stroke="#57a6b5" stroke-width="23" fill="none" opacity=".7"><path d="M334 269 L267 349 L291 447 L254 501"/><path d="M620 269 L687 343 L662 441 L698 497"/></g>
+<g stroke="#bbf1e8" stroke-width="27" fill="none"><path d="M268 297 L226 369 L264 462 L246 513"/><path d="M653 303 L716 382 L673 473 L699 519"/></g>
+<g stroke="#56c7d1" stroke-width="9" fill="none"><path d="M268 297 L226 369 L264 462 L246 513"/><path d="M653 303 L716 382 L673 473 L699 519"/></g>
+<polygon points="275,210 570,173 682,267 368,320" fill="url(#body)" stroke="#7edbda" stroke-width="5"/>
+<polygon points="275,210 570,173 570,219 275,255" fill="#173c4e" stroke="#7edbda" stroke-opacity=".65" stroke-width="2"/>
+<path d="M368 320V276L682 225V267Z" fill="#0c2638" stroke="#7edbda" stroke-width="3"/>
+<g fill="#a9f2e6" stroke="#08263a" stroke-width="8"><circle cx="268" cy="297" r="21"/><circle cx="226" cy="369" r="20"/><circle cx="264" cy="462" r="19"/><circle cx="653" cy="303" r="21"/><circle cx="716" cy="382" r="20"/><circle cx="673" cy="473" r="19"/></g>
+<g fill="none" stroke="#e4fcf7" stroke-width="5"><path d="M220 504L272 504 M677 516L730 516"/></g>
+<g stroke="#8ce4dc" stroke-opacity=".8" fill="none"><path d="M346 217L386 274 M568 192L617 238"/><path d="M422 230 L537 214"/></g>
+<g fill="#b5f6ed"><rect x="450" y="228" width="48" height="7" rx="3" transform="rotate(-8 450 228)"/><circle cx="570" cy="238" r="5"/><circle cx="592" cy="236" r="5"/><circle cx="614" cy="233" r="5"/></g>
+</g>
+<g stroke="#76dee1" stroke-width="1.7" fill="none" opacity=".7"><path d="M291 448L140 397H66 M684 380L795 332H888 M476 193L524 100H650"/></g>
+<g font-family="Arial, sans-serif" fill="#a6e7e8" font-size="18" letter-spacing="1.6"><text x="62" y="385">3-DOF LEG</text><text x="745" y="324">SERVO JOINTS</text><text x="650" y="97">12 ACTUATORS</text></g>
+<g font-family="Arial, sans-serif" font-size="13" letter-spacing="2.2" fill="#71a9b4"><text x="46" y="50">SYSTEM CONCEPT // 12-DOF QUADRUPED</text><text x="615" y="573">ILLUSTRATIVE SCHEMATIC</text></g>
+</svg>
